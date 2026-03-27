@@ -1,0 +1,17 @@
+/vendor
+/node_modules
+.env
+.env.*
+*.sqlite
+*.sqlite-journal
+.DS_Store
+.idea
+.vscode
+/storage/*.key
+/storage/logs/*.log
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*.php
+/public/storage
+composer.lock
